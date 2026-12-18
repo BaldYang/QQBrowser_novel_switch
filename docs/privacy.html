@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HBS7ECGPZN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-HBS7ECGPZN');
+  </script>
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QQ浏览器小说文本转换器隐私政策</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #1f2933;
+      --muted: #5b6b7a;
+      --line: #e3e8ef;
+      --accent: #2f6fd6;
+      --accent-soft: #eaf2ff;
+      --warn-bg: #fff7e6;
+      --warn-line: #f0c36d;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f141b;
+        --card: #161d26;
+        --text: #e6edf3;
+        --muted: #9aa7b4;
+        --line: #273241;
+        --accent: #6aa9ff;
+        --accent-soft: #1b2a3f;
+        --warn-bg: #2a2113;
+        --warn-line: #8a6a2f;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      font-size: 16px;
+      line-height: 1.85;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 32px 18px 64px;
+    }
+
+    header.hero {
+      padding: 26px 0 8px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12.5px;
+      letter-spacing: .04em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 4px 12px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 32px;
+      line-height: 1.3;
+      margin: 0 0 10px;
+      letter-spacing: .01em;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .meta strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-top: 22px;
+      box-shadow: 0 1px 2px rgba(16, 24, 40, .04);
+    }
+
+    .lead {
+      margin: 0;
+    }
+
+    h2 {
+      font-size: 21px;
+      margin: 0 0 12px;
+      padding-left: 12px;
+      border-left: 4px solid var(--accent);
+      line-height: 1.4;
+    }
+
+    h3 {
+      font-size: 16.5px;
+      margin: 20px 0 6px;
+    }
+
+    p {
+      margin: 8px 0;
+    }
+
+    ul,
+    ol {
+      margin: 8px 0;
+      padding-left: 1.35em;
+    }
+
+    li {
+      margin: 5px 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 88%;
+      background: var(--accent-soft);
+      border-radius: 5px;
+      padding: 1px 6px;
+      word-break: break-all;
+    }
+
+    .note {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-line);
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 14.5px;
+      margin: 14px 0 4px;
+    }
+
+    .note strong {
+      font-weight: 700;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.5px;
+      margin: 10px 0 4px;
+    }
+
+    th,
+    td {
+      border: 1px solid var(--line);
+      padding: 9px 11px;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    th {
+      background: var(--accent-soft);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    .part {
+      display: inline-block;
+      font-size: 12.5px;
+      letter-spacing: .05em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-radius: 6px;
+      padding: 1px 8px;
+      margin-right: 8px;
+      vertical-align: 2px;
+    }
+
+    footer {
+      margin-top: 26px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    .top {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 560px) {
+      .wrap {
+        padding: 22px 12px 44px;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+
+      .card {
+        padding: 18px 16px;
+        border-radius: 14px;
+      }
+
+      table {
+        font-size: 13px;
+      }
+
+      th,
+      td {
+        padding: 7px 8px;
+      }
+
+      th {
+        white-space: normal;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        color: #000;
+        font-size: 12pt;
+      }
+
+      .card {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+        margin-top: 12px;
+      }
+
+      .top {
+        display: none;
+      }
+
+      a {
+        color: #000;
+        text-decoration: underline;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <header class="hero">
+      <h1>QQ浏览器小说文本转换器 隐私政策</h1>
+      <p class="meta">更新日期：<strong>2026 年 12 月 18 日</strong>　 　生效日期：<strong>2026 年 12 月 18 日</strong></p>
+      <p class="meta">适用范围：<strong>QQ浏览器小说文本转换器 Android 应用</strong> 与 <strong>QQ浏览器小说文本转换器官方网站</strong></p>
+    </header>
+
+    <main>
+      <section class="card" id="intro">
+        <p class="lead">本隐私政策同时适用于 <strong>QQ浏览器小说文本转换器</strong> Android 应用（以下简称“本应用”）与
+          <strong>QQ浏览器小说文本转换器官方网站</strong>（以下简称“本网站”）。我们深知个人信息保护的重要性，并按照《中华人民共和国个人信息保护法》《中华人民共和国网络安全法》《中华人民共和国数据安全法》等法律法规的要求处理相关信息。
+        </p>
+        <div class="note"><strong>核心承诺：</strong>本应用的小说内容处理全部在您的设备本地完成——我们<strong>不会上传</strong>您的小说缓存、章节正文或转换后的 TXT
+          文件到我们的服务器；本应用无需注册或登录账号。本网站为静态介绍页面，无需注册登录，不收集您主动填写的个人资料。<strong>本应用包含 Google AdMob 广告，本网站部分页面包含 Google AdSense
+            广告</strong>，其信息处理详见下文。</div>
+      </section>
+
+      <section class="card" id="scope">
+        <h2>一、适用范围</h2>
+        <p>本政策适用于本应用（Android
+          应用“QQ浏览器小说文本转换器”）的全部功能与版本，以及本网站的全部页面（包括首页、使用说明、公告、更新等页面）。若某一分发渠道的版本功能或第三方组件存在差异，以该版本的实际功能为准。</p>
+        <p>本政策不适用于由第三方提供的应用、服务或网站（例如 Shizuku、浏览器、邮件应用、微信、支付宝、GitHub、Gitee、视频及社交平台、第三方问卷平台等），这些第三方对您信息的处理适用其各自的隐私政策。</p>
+      </section>
+
+      <section class="card" id="app-data">
+        <h2><span class="part">软件</span>二、本应用处理的信息</h2>
+        <p>本应用坚持“最小必要”原则，仅在实现以下功能所必需的范围内处理信息：</p>
+
+        <h3>1. 本地小说文件的读取（仅在您主动操作时）</h3>
+        <p>当您点击“检索已下载的小说”或“转换”时，本应用会在您的设备本地读取已下载的小说缓存文件（包括书目信息文件及章节文件），用于在列表中展示小说、解析章节标题与正文并合并生成 TXT
+          文本。上述读取<strong>仅在您的设备本机进行</strong>，不会上传到我们的任何服务器；本应用也不会修改或删除您的原始缓存文件。</p>
+        <p>在 Android 10 及以上系统中，读取其他应用目录需要借助独立第三方工具 <strong>Shizuku</strong> 的授权能力（详见第五部分）；在 Android 9
+          及以下系统中通过系统存储权限直接读取。</p>
+
+        <h3>2. 转换结果的写入（仅在您主动操作时）</h3>
+        <p>当您点击“转换”时，本应用会在设备的本地存储中创建转换结果文件（TXT），保存到应用输出目录，并在应用专属目录中生成一份用于分享的副本。写入仅限本次转换生成的结果文件，不会修改或删除您的其他文件。</p>
+
+        <h3>3. 网络信息</h3>
+        <p>本应用仅在以下场景发起网络请求：</p>
+        <ul>
+          <li><strong>检查更新</strong>：向指定的更新信息页面（GitHub Pages 等）获取最新版本号、更新说明与下载链接；</li>
+          <li><strong>获取公告</strong>：向公告信息页面获取最新公告内容；</li>
+          <li><strong>对网络状态的判断</strong>：用于在无网络时提示用户（读取系统网络连接状态，不含位置信息）；</li>
+          <li><strong>第三方统计 SDK</strong>：Firebase Analytics 按第五部分所述收集应用使用统计信息。</li>
+        </ul>
+        <p>在上述网络请求中，接收方服务器可能按其常规日志机制记录您的 IP 地址、设备型号、操作系统版本、请求时间等信息；本应用自身不会将这些信息与您的身份进行关联。</p>
+
+        <h3>4. 通知</h3>
+        <p>当您进行小说转换时，本应用会通过前台服务在通知栏显示转换进度（Android 13
+          及以上需要您授予通知权限）。通知内容仅包含小说名称与转换进度，不含正文内容。若您不希望收到通知，可在系统设置中关闭本应用的通知权限，这不会影响转换功能。</p>
+
+        <h3>5. 分享与外部跳转</h3>
+        <p>当您主动使用“分享”功能时，本应用会调用系统分享面板，将生成的 TXT
+          文件发送给您选择的应用；当您主动点击更新、公告、反馈、第三方信息共享清单、打赏等入口时，本应用可能打开系统浏览器、邮件应用、微信或支付宝等第三方应用。这些操作均由您主动触发，第三方的信息处理适用其隐私政策。</p>
+
+        <h3>6. 广告服务（Google AdMob）</h3>
+        <p>本应用集成了 Google AdMob（Google Mobile Ads SDK，由 Google LLC 提供），用于在应用内展示广告（如横幅广告），以支持应用的运营与开发。AdMob SDK
+          可能自动收集以下信息：广告 ID（Android 广告 ID）、设备信息（设备型号、操作系统版本、语言、时区等）、IP
+          地址及由此推断的大致位置、应用与广告的交互数据（广告展示、点击等）以及用于广告投放、防欺诈和效果统计的其他标识信息。具体收集范围以 Google 官方说明为准，详见第五部分第 1 项。</p>
+        <p>您可以在系统设置中管理广告个性化设置（例如 Android 的“设置 → 隐私/Google → 广告”中删除广告 ID
+          或退出广告个性化；不同系统路径可能不同），也可以在浏览器或系统设置中限制广告跟踪。关闭个性化广告后，您仍可能看到非个性化广告。若您所在地区法律要求，我们会在取得相应同意后再进行相关处理。</p>
+
+        <h3>7. 我们不收集的信息</h3>
+        <p>本应用不要求注册账号，不收集您的姓名、手机号、邮箱地址、通讯录、短信、精确位置、相机或麦克风内容；不读取您的剪切板。除本政策列明的第三方服务（Google AdMob、Firebase Analytics
+          等）按其隐私政策处理的信息外，本应用不会自行收集其他个人信息。</p>
+      </section>
+
+      <section class="card" id="permissions">
+        <h2><span class="part">软件</span>三、本应用权限说明</h2>
+        <p>本应用申请以下权限，均与对应功能直接相关，且会在具体功能需要使用前向您申请：</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>权限</th>
+                <th>使用场景 / 目的</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>INTERNET</code></td>
+                <td>检查更新、获取公告、Firebase Analytics 统计上报、加载 Google AdMob 广告</td>
+              </tr>
+              <tr>
+                <td><code>ACCESS_NETWORK_STATE</code></td>
+                <td>判断网络是否可用，无网络时给出提示；AdMob 广告加载</td>
+              </tr>
+              <tr>
+                <td><code>com.google.android.gms.permission.AD_ID</code> 等广告服务权限</td>
+                <td>供 Google Mobile Ads（AdMob）SDK 获取/使用广告 ID，用于广告投放、频次控制、防欺诈与效果统计；相关权限由 SDK 自动声明，可能还包括
+                  <code>ACCESS_ADSERVICES_AD_ID</code>、<code>ACCESS_ADSERVICES_ATTRIBUTION</code>、<code>ACCESS_ADSERVICES_TOPICS</code>
+                  等
+                </td>
+              </tr>
+              <tr>
+                <td><code>FOREGROUND_SERVICE</code><br><code>FOREGROUND_SERVICE_DATA_SYNC</code></td>
+                <td>转换期间使用前台服务执行任务，并在通知栏显示进度</td>
+              </tr>
+              <tr>
+                <td><code>POST_NOTIFICATIONS</code></td>
+                <td>Android 13 及以上显示转换进度通知（可拒绝，不影响转换）</td>
+              </tr>
+              <tr>
+                <td><code>READ_EXTERNAL_STORAGE</code><br><code>WRITE_EXTERNAL_STORAGE</code></td>
+                <td>仅 Android 9 及以下系统用于读取已下载的小说缓存并保存转换结果；Android 10 及以上通过 Shizuku 完成</td>
+              </tr>
+              <tr>
+                <td>Shizuku 授权</td>
+                <td>通过您授权的 Shizuku 服务访问已下载小说所在目录并保存转换结果</td>
+              </tr>
+              <tr>
+                <td>查询已安装应用（queries）</td>
+                <td>仅在本机判断浏览器、Shizuku 是否已安装，以便给出相应引导</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>您可在系统设置中随时管理或撤回上述权限。撤回权限后，对应功能可能无法使用，但不影响其他功能。</p>
+      </section>
+
+      <section class="card" id="web">
+        <h2><span class="part">网站</span>四、本网站处理的信息</h2>
+        <p>
+          本网站为软件官方网站的静态页面集合，用于介绍软件功能、提供使用说明、发布公告与更新信息、提供下载链接及第三方链接。本网站无需注册或登录，没有注册、登录、支付或站内留言功能，不收集您主动填写的姓名、手机号、邮箱等个人信息。
+        </p>
+        <p>与大多数网站相同，本网站使用了以下第三方服务，这些服务可能通过 Cookie、像素标签或类似技术处理您的信息：</p>
+
+        <h3>1. Google Analytics（网站访问统计）</h3>
+        <ul>
+          <li><strong>用途</strong>：统计页面访问量、访问来源、停留时间、设备与浏览器类型等，用于了解网站使用情况并改进内容。</li>
+          <li><strong>可能收集的信息</strong>：访问的页面及时间、来源页面、浏览器与设备信息、操作系统、由 IP 地址推断的大致位置、Cookie 标识符（如 <code>_ga</code> 等）等。
+          </li>
+          <li><strong>收集方式</strong>：通过网页中嵌入的 Google Analytics（gtag.js）脚本自动采集。</li>
+          <li><strong>第三方隐私政策</strong>：<a href="https://policies.google.com/privacy?hl=zh-CN" target="_blank"
+              rel="noopener noreferrer">https://policies.google.com/privacy?hl=zh-CN</a></li>
+          <li><strong>您的选择</strong>：您可在浏览器中拒绝或删除 Cookie；也可安装 <a href="https://tools.google.com/dlpage/gaoptout"
+              target="_blank" rel="noopener noreferrer">Google Analytics 停用浏览器插件</a> 以阻止其统计您的访问。</li>
+        </ul>
+
+        <h3>2. Google AdSense（网站广告）</h3>
+        <ul>
+          <li><strong>说明</strong>：本网站的部分页面展示由 Google AdSense 提供的广告。本应用（App）内的广告由 Google AdMob 提供，详见第五部分。</li>
+          <li><strong>可能收集的信息</strong>：Google 及其合作伙伴可能使用 Cookie 或类似技术，基于您访问本网站及其他网站的情况展示个性化广告，并收集设备信息、IP
+            地址、广告展示与点击等交互数据。</li>
+          <li><strong>第三方隐私政策</strong>：<a href="https://policies.google.com/technologies/ads?hl=zh-CN" target="_blank"
+              rel="noopener noreferrer">https://policies.google.com/technologies/ads?hl=zh-CN</a></li>
+          <li><strong>您的选择</strong>：您可在浏览器设置中禁用第三方 Cookie；或访问 <a href="https://adssettings.google.com/" target="_blank"
+              rel="noopener noreferrer">Google 广告设置</a> 管理个性化广告；部分浏览器/系统也提供“限制广告跟踪”等选项。</li>
+        </ul>
+
+        <h3>3. 服务器与托管日志</h3>
+        <p>本网站托管于 GitHub Pages（GitHub, Inc.）。当您访问本网站时，托管服务商可能按其常规机制记录 IP 地址、请求时间、访问页面、浏览器类型、引用页等日志信息，用于安全防护与运营统计。相关处理适用
+          GitHub 的隐私声明：<a
+            href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+            target="_blank" rel="noopener noreferrer">GitHub General Privacy Statement</a>。</p>
+
+        <h3>4. 外部链接</h3>
+        <p>本网站包含指向 GitHub、Gitee、Bilibili、微博、抖音、小红书、微信视频号、Shizuku
+          官网以及第三方问卷/反馈表单等站点的链接。当您点击这些链接后，您将离开本网站并受相应第三方平台隐私政策约束，我们无法控制第三方的信息处理行为。</p>
+
+        <h3>5. Cookie 管理</h3>
+        <p>您可通过浏览器设置管理、拒绝或删除 Cookie；禁用 Cookie 一般不影响浏览本网站的文字内容，但可能影响统计与广告的呈现。不同浏览器的设置路径不同，请参考您所使用浏览器的帮助说明。</p>
+      </section>
+
+      <section class="card" id="thirdparty">
+        <h2><span class="part">软件与网站</span>五、第三方 SDK、服务与外部链接</h2>
+        <p>为实现特定功能，本应用使用了以下第三方组件或服务：</p>
+
+        <h3>1. Google Mobile Ads / AdMob（Google LLC，仅本应用）</h3>
+        <ul>
+          <li><strong>用途</strong>：在应用内展示广告（如横幅广告），以支持应用的运营与开发。</li>
+          <li><strong>可能收集的信息</strong>：广告 ID（Android 广告 ID）、设备信息与标识符（设备型号、操作系统版本、语言、时区等）、IP
+            地址及大致位置、应用与广告的交互数据（广告展示、点击等）以及用于广告投放、频次控制、防欺诈与效果统计的其他信息；具体以 Google 官方说明为准。</li>
+          <li><strong>收集方式</strong>：由 Google Mobile Ads SDK 自动采集。</li>
+          <li><strong>隐私政策</strong>：<a href="https://policies.google.com/technologies/ads?hl=zh-CN" target="_blank"
+              rel="noopener noreferrer">https://policies.google.com/technologies/ads?hl=zh-CN</a>　（Google 隐私政策：<a
+              href="https://policies.google.com/privacy?hl=zh-CN" target="_blank"
+              rel="noopener noreferrer">https://policies.google.com/privacy?hl=zh-CN</a>）</li>
+          <li><strong>您的选择</strong>：在系统设置中限制广告个性化或重置/删除广告 ID；也可访问 <a href="https://adssettings.google.com/"
+              target="_blank" rel="noopener noreferrer">Google 广告设置</a> 管理个性化广告。</li>
+        </ul>
+        <div class="note">说明：部分分发渠道的版本（如不含 Google 服务的国内商店版）可能不包含 Google Mobile Ads（AdMob）SDK；该版本不适用本节。</div>
+
+        <h3>2. Firebase Analytics（Google LLC，仅本应用）</h3>
+        <ul>
+          <li><strong>用途</strong>：统计应用事件及会话情况，帮助我们了解应用的使用情况并改进产品。</li>
+          <li><strong>可能收集的信息</strong>：应用实例标识符、设备信息与标识符（如 Android ID、广告 ID 等，依系统设置与地区而定）、应用使用事件与会话信息、由 IP 地址推断的大致位置等。
+          </li>
+          <li><strong>收集方式</strong>：由 SDK 自动采集。</li>
+          <li><strong>隐私政策</strong>：<a href="https://policies.google.com/privacy?hl=zh-CN" target="_blank"
+              rel="noopener noreferrer">https://policies.google.com/privacy?hl=zh-CN</a></li>
+          <li><strong>您的选择</strong>：您可在系统设置中限制广告个性化或重置/删除广告 ID；如所在地区法律要求，我们会在取得相应同意后再使用相关功能。</li>
+        </ul>
+        <div class="note">说明：部分分发渠道的版本（如不含 Google 服务的国内商店版）可能不包含 Firebase Analytics SDK；该版本不适用本节。</div>
+
+        <h3>3. Shizuku（独立第三方开源工具，仅本应用）</h3>
+        <ul>
+          <li><strong>用途</strong>：在 Android 10 及以上系统中，经您授权后以特权方式访问已下载小说的缓存目录，并保存转换结果。</li>
+          <li><strong>说明</strong>：Shizuku 是独立于本应用的第三方应用，拥有独立的隐私政策；本应用不收集您的 Shizuku 凭证。您可以随时在 Shizuku 应用中撤销对本应用的授权。</li>
+          <li><strong>项目地址</strong>：<a href="https://github.com/RikkaApps/Shizuku" target="_blank"
+              rel="noopener noreferrer">https://github.com/RikkaApps/Shizuku</a></li>
+        </ul>
+
+        <h3>4. 网站统计与广告（Google LLC，仅本网站）</h3>
+        <p>本网站使用 Google Analytics 进行访问统计，并在部分页面展示 Google AdSense 广告；其处理方式详见本政策“四、本网站处理的信息”。</p>
+
+        <h3>5. 其他第三方应用与网站</h3>
+        <p>系统分享、浏览器、邮件应用、设置页面、应用商店、微信、支付宝以及本网站链接的视频/社交平台、问卷平台等均属于第三方应用或服务，仅在您主动触发相关功能或被链接跳转时被调用，它们对信息的处理适用其各自的隐私政策。</p>
+      </section>
+
+      <section class="card" id="storage">
+        <h2><span class="part">软件与网站</span>六、信息存储与保留</h2>
+        <ul>
+          <li><strong>本地文件（软件）</strong>：转换生成的 TXT
+            文件及其分享副本保存在您的设备本地，直至您手动删除或卸载本应用（卸载应用不会自动删除您保存在公共目录的转换结果文件，您可在文件管理中自行删除）；</li>
+          <li><strong>应用数据（软件）</strong>：本应用在设备本地保存少量运行所需数据（如公告已读标记等），卸载本应用后随应用数据一并删除；</li>
+          <li><strong>AdMob 广告数据（软件）</strong>：由 Google Mobile Ads SDK 按其隐私政策处理与保留，本应用不另行保存；</li>
+          <li><strong>Firebase Analytics 数据（软件）</strong>：按 Google 的隐私政策保留，本应用不另行保存；</li>
+          <li><strong>网站统计与广告数据（网站）</strong>：由 Google Analytics / Google AdSense 按其隐私政策保留；</li>
+          <li><strong>服务器日志（软件与网站）</strong>：由接收方服务器（如 GitHub Pages）按其隐私政策保留。</li>
+        </ul>
+      </section>
+
+      <section class="card" id="share">
+        <h2><span class="part">软件与网站</span>七、共享、转让与公开披露</h2>
+        <p>除以下情形外，我们不会向任何第三方共享、转让或公开披露您的个人信息：</p>
+        <ul>
+          <li>已在本政策列明的第三方 SDK / 服务（Google AdMob、Firebase Analytics、Shizuku、Google Analytics、Google AdSense、GitHub Pages
+            等）为实现其说明用途所需而进行的数据处理；</li>
+          <li>在您主动选择分享、跳转或使用第三方功能时，由您选择的第三方应用/服务处理相关信息；</li>
+          <li>法律法规规定或有权机关依法要求提供的情形。</li>
+        </ul>
+        <p>我们不会出售您的个人信息。本应用的核心转换功能在本地完成，我们无法获取您的小说内容。</p>
+      </section>
+
+      <section class="card" id="rights">
+        <h2><span class="part">软件与网站</span>八、您的权利</h2>
+        <p>依据相关法律法规，您享有查询、复制、更正、删除个人信息以及撤回同意等权利。由于本应用不需要注册账号、也不在我们的服务器保存您的个人信息，您可以通过以下方式实现：</p>
+        <ul>
+          <li><strong>管理权限</strong>：在系统设置中查看、开启或关闭本应用的存储、通知等权限；</li>
+          <li><strong>撤回 Shizuku 授权</strong>：在 Shizuku 应用中关闭对本应用的授权；</li>
+          <li><strong>删除本地数据</strong>：在系统文件管理器中删除本应用生成的输出文件，或在系统设置中清除本应用数据/卸载本应用；</li>
+          <li><strong>限制统计与广告</strong>：在系统设置中限制广告个性化或重置/删除广告 ID（适用于本应用内的 Google AdMob 广告）；网站访客可通过浏览器管理 Cookie、使用 Google
+            广告设置或 Google Analytics 停用插件；</li>
+          <li><strong>投诉举报</strong>：如您认为我们的处理侵犯了您的合法权益，您还可以向有关监管部门投诉或举报。</li>
+        </ul>
+      </section>
+
+      <section class="card" id="minor">
+        <h2><span class="part">软件与网站</span>九、未成年人保护</h2>
+        <p>本应用为本地工具类软件，本网站为软件介绍页面，均不面向 14 周岁以下的儿童单独提供服务，也不会主动收集儿童的个人信息。若您为未成年人，请在监护人的陪同和同意下阅读本政策并使用本应用或访问本网站。</p>
+      </section>
+
+      <section class="card" id="security">
+        <h2><span class="part">软件与网站</span>十、数据安全</h2>
+        <p>本应用的小说读取、解析与转换均在您的设备本地完成，我们不会将小说内容、转换结果上传到服务器。本网站为静态页面，不保存您提交的个人资料。为保护您的信息安全，我们仅申请实现功能所必需的权限，并建议您妥善保管设备与
+          Shizuku 授权；同时请注意第三方统计、广告与链接服务按其各自的隐私政策处理信息。任何技术措施都无法保证绝对安全，请避免在不受信任的设备上使用 Shizuku 授权。</p>
+      </section>
+
+      <section class="card" id="changes">
+        <h2><span class="part">软件与网站</span>十一、政策更新</h2>
+        <p>
+          我们可能根据法律法规变化、功能调整、网站内容或第三方组件变化而更新本政策。更新后的政策将在本页面发布，并更新顶部的“更新日期”；若更新涉及您的重要权利，我们会在应用内或网站页面以适当方式提示。建议您定期查阅本页面以了解最新的隐私保护措施。
+        </p>
+        <a class="top" href="#intro">↑ 返回顶部</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>「QQ浏览器小说文本转换器」 Copyright (c) 2024-2027 Mr. Measure</p>
+    </footer>
+
+  </div>
+</body>
+
+</html>
