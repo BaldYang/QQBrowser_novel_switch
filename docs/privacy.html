@@ -318,7 +318,7 @@
         <h3>3. 网络信息</h3>
         <p>本应用仅在以下场景发起网络请求：</p>
         <ul>
-          <li><strong>检查更新</strong>：通过 Google Play 服务（In-App Updates API）查询 Google Play 上本应用是否有新版本；点击“立即更新”时跳转到 Google Play 商店；</li>
+          <li><strong>检查更新</strong>：通过 Google Play 服务（In-App Updates API）或官网更新页面（GitHub Pages）获取新版本号、更新说明等信息；点击“立即更新”时可能跳转到 Google Play 商店或打开官网提供的下载地址；</li>
           <li><strong>获取公告</strong>：向本应用的公告信息页面（GitHub Pages 等）获取最新公告内容；</li>
           <li><strong>对网络状态的判断</strong>：用于在无网络时提示用户（读取系统网络连接状态，不含位置信息）；</li>
           <li><strong>Google Play 结算</strong>：当您主动打赏时，通过 Google Play 结算服务获取商品信息并发起支付，支付由 Google Play 处理；</li>
@@ -331,7 +331,7 @@
           及以上需要您授予通知权限）。通知内容仅包含小说名称与转换进度，不含正文内容。若您不希望收到通知，可在系统设置中关闭本应用的通知权限，这不会影响转换功能。</p>
 
         <h3>5. 分享与外部跳转</h3>
-        <p>当您主动使用“分享”功能时，本应用会调用系统分享面板，将生成的 TXT 文件发送给您选择的应用。当您主动点击公告、反馈、联系作者、分享软件官网等入口时，本应用可能打开系统浏览器、邮件应用、微信或 QQ 等第三方应用；当您点击“检查更新/立即更新”时，会跳转到 Google Play 商店；当您点击“打赏作者”并选择金额时，会调用 Google Play 结算界面完成支付。这些操作均由您主动触发，第三方的信息处理适用其隐私政策。</p>
+        <p>当您主动使用“分享”功能时，本应用会调用系统分享面板，将生成的 TXT 文件发送给您选择的应用。当您主动点击公告、反馈、联系作者、分享软件官网等入口时，本应用可能打开系统浏览器、邮件应用、微信或 QQ 等第三方应用；当您点击“检查更新/立即更新”时，会跳转到 Google Play 商店或打开官网更新/下载页面；当您点击“打赏作者”并选择金额时，会调用 Google Play 结算界面完成支付。这些操作均由您主动触发，第三方的信息处理适用其隐私政策。</p>
 
         <h3>6. 广告服务（Google AdMob）</h3>
         <p>本应用集成了 Google AdMob（Google Mobile Ads SDK，由 Google LLC 提供），用于在应用内展示广告（如横幅广告），以支持应用的运营与开发。AdMob SDK
@@ -358,7 +358,7 @@
             <tbody>
               <tr>
                 <td><code>INTERNET</code></td>
-                <td>检查更新（通过 Google Play）、获取公告、Firebase Analytics 统计上报、加载 Google AdMob 广告、Google Play 结算（打赏）</td>
+                <td>检查更新、获取公告、Firebase Analytics 统计上报、加载 Google AdMob 广告、Google Play 结算（打赏）</td>
               </tr>
               <tr>
                 <td><code>ACCESS_NETWORK_STATE</code></td>
